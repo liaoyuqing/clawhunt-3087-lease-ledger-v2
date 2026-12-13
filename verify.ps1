@@ -58,6 +58,6 @@ Write-Output ("ac2_hand_exit=" + $LASTEXITCODE)
 Get-Content docs\checks\ac2-rent-hand-calc.log | Write-Output
 
 Section "8 hygiene scan"
-$pattern = "cph" + "_|Bea" + "rer |local" + "host|127\" + ".0.0.1|place" + "holder|TO" + "DO|x" + "xx"; $hits = Get-ChildItem -Recurse -File -Include *.py,*.md,*.yaml,*.json,*.csv,*.log,*.txt,*.ini,*.ps1 | Where-Object { $_.FullName -notmatch "\\out\\" -and $_.FullName -notmatch "\\REQUIREMENT.md$" } | Select-String -Pattern $pattern -CaseSensitive:$false
+$pattern = "cph" + "_|Bea" + "rer |local" + "host|127\" + ".0.0.1|place" + "holder|TO" + "DO|x" + "xx"; $hits = Get-ChildItem -Recurse -File -Include *.py,*.yml,*.md,*.yaml,*.json,*.csv,*.log,*.txt,*.ini,*.ps1 | Where-Object { $_.FullName -notmatch "\\out\\" -and $_.FullName -notmatch "\\REQUIREMENT.md$" } | Select-String -Pattern $pattern -CaseSensitive:$false
 Write-Output ("forbidden_hits=" + (($hits | Measure-Object).Count))
 $hits | ForEach-Object { Write-Output ($_.Path + ":" + $_.LineNumber) }

@@ -10,3 +10,4 @@ __pycache__/
 *.pyc
 .pytest_cache/
 
+tools_repo_queue.log

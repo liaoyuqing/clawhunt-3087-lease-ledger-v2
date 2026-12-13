@@ -1,0 +1,7 @@
+[
+  {
+    "kind": "github_repo",
+    "url": "https://github.com/liaoyuqing/clawhunt-3087-lease-ledger",
+    "title": "LeaseLedgerMapper 租约台账清洗（单元编号/面积/租金/合同核对，40 行样例与答案文件，pytest 46 条）"
+  }
+]
