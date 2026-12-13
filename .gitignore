@@ -1,0 +1,12 @@
+# local notes kept out of the public repo
+REQUIREMENT.md
+session-id.txt
+REVIEW.md
+BLOCKER.md
+HANDOFF.md
+clean/
+out/
+__pycache__/
+*.pyc
+.pytest_cache/
+

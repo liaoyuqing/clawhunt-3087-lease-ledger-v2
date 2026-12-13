@@ -1,0 +1,4 @@
+# Runtime dependency
+PyYAML==6.0.4
+# Test dependency
+pytest==8.3.4

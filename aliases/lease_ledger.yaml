@@ -1,0 +1,101 @@
+# Column aliases for lease ledger extracts, plus the value maps used to turn
+# free-text cells into the codes stored on lease records.
+source_type: lease_ledger
+version: 1
+
+required_fields:
+  - unit_code
+  - start_on
+  - contract_no
+
+# 15 source field groups; the first alias that matches a header wins.
+fields:
+  unit_code:
+    - 单元编号
+    - 房号
+    - 工位号
+    - 位置
+    - 单元号
+    - 单元
+  floor:
+    - 楼层
+    - 所在楼层
+    - 层数
+  unit_type:
+    - 单元类型
+    - 类型
+    - 业态
+  area_sqm:
+    - 面积
+    - 建筑面积
+    - 使用面积
+    - 计价面积
+  desk_count:
+    - 工位数
+    - 工位数量
+    - 工位
+  company:
+    - 承租企业
+    - 承租方
+    - 客户名称
+    - 企业名称
+  contract_no:
+    - 关联合同编号
+    - 合同编号
+    - 合同号
+  start_on:
+    - 起租日
+    - 起租日期
+    - 开始日期
+    - 计租起始日
+  end_on:
+    - 到期日
+    - 到期日期
+    - 结束日期
+  monthly_rent:
+    - 月租金
+    - 月租金(元)
+    - 月租
+  unit_price:
+    - 单价
+    - 单价(元)
+    - 租金单价
+  unit_price_basis_text:
+    - 单价口径
+    - 计价口径
+    - 单价单位
+  free_rent:
+    - 免租期
+    - 免租
+    - 免租月数
+  deposit:
+    - 押金
+    - 保证金
+    - 押金(元)
+  status_text:
+    - 租约状态
+    - 状态
+  moved_out_on:
+    - 退租日期
+    - 退租日
+    - 搬离日期
+
+value_maps:
+  unit_type:
+    固定工位: fixed_desk
+    独立办公室: private_office
+    流动工位: flex_desk
+    会议室包月: meeting_room_monthly
+    仓储: storage
+  status:
+    在租: active
+    预定: reserved
+    已退租: moved_out
+  unit_price_basis:
+    元/㎡/天: per_sqm_day
+    元/平方米/天: per_sqm_day
+    元/平米/天: per_sqm_day
+    per_sqm_day: per_sqm_day
+    元/工位/月: per_desk_month
+    元/工位每月: per_desk_month
+    per_desk_month: per_desk_month
